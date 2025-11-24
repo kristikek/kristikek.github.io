@@ -1,0 +1,80 @@
+/* Общие стили */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a2e; /* Темно-фиолетовый/черный фон */
+    color: #e0e0ff; /* Светло-голубой текст */
+    line-height: 1.6;
+}
+
+header {
+    background-color: #0f0e17; /* Очень темный фон шапки */
+    color: white;
+    padding: 1em 0;
+    text-align: center;
+    border-bottom: 3px solid #00bcd4; /* Бирюзовый акцент */
+}
+
+header h1 {
+    margin: 0 0 0.5em 0;
+    font-size: 2.2em;
+}
+
+/* Навигация */
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: #ff69b4; /* Яркий розовый (Pink) для акцента */
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+main {
+    padding: 30px;
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: #2e2e48; /* Чуть светлее основного фона */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 188, 212, 0.4); /* Неоновый отблеск */
+}
+
+h2, h3 {
+    color: #00bcd4; /* Бирюзовый для заголовков */
+    border-bottom: 2px dashed #4a4a6a;
+    padding-bottom: 5px;
+}
+
+/* Стили для таблиц */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+th, td {
+    border: 1px solid #4a4a6a;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #3f3f65;
+    color: #e0e0ff;
+}
+
+/* Футер */
+footer {
+    text-align: center;
+    padding: 1em 0;
+    background-color: #0f0e17;
+    color: #9999cc;
+    margin-top: 30px;
+    border-top: 3px solid #ff69b4;
+}
